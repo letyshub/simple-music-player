@@ -22,20 +22,27 @@
     "music-metadata": "^11.16.0"
   },
   "devDependencies": {
-    "electron": "^44.4.5",
-    "electron-builder": "^26.15.3",
+    "electron": "^44.12.2",
+    "electron-builder": "^27.0.0-alpha.17",
     "playwright-core": "^1.63.0",
     "png-to-ico": "^3.0.2",
-    "sharp": "^0.35.4",
-    "vitest": "^4.1.11"
+    "sharp": "^0.35.6",
+    "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "node-gyp": {
+      "tar": "^8.1.8"
+    }
   },
   "build": {
     "appId": "pl.local.simplemusicplayer",
     "productName": "Simple Music Player",
-    "files": [
-      "src/**/*",
-      "package.json"
-    ],
+    "fileOptions": {
+      "files": [
+        "src/**/*",
+        "package.json"
+      ]
+    },
     "win": {
       "target": [
         {
@@ -69,6 +76,6 @@
     "url": "https://github.com/letyshub/simple-music-player/issues"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12.0"
   }
 }
