@@ -65,7 +65,7 @@ zbuduj aplikację ze źródeł — instrukcja niżej.
 
 ## Uruchomienie ze źródeł
 
-Potrzebujesz Node.js 20 lub nowszego.
+Potrzebujesz Node.js 22.12 lub nowszego.
 
 ```bash
 npm install
